@@ -12,7 +12,7 @@
 | 7     | 📓 Notatki + powtórka             | - |
 
 
-## Ad. 5 intro to networking
+## [Ad. 5 Intro to networking](https://tryhackme.com/room/introtonetworking)
 
 ### Model OSI
 OSI (Open Systems Interconnection) to model obrazujący schemat komunikacji w sieci.
